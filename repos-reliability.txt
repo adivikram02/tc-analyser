@@ -1,0 +1,8 @@
+# name  url  commit
+# The commits are the ones used in the v1 runs, so v1 and v2 analyse the same snapshots.
+resilience4j  https://github.com/resilience4j/resilience4j     aa9aacb8cb5333f2dee2590ff07f05f2c942d602
+zookeeper     https://github.com/apache/zookeeper              7f4ebb356a6efeb1674bb5dc48ecb6caf1fc017b
+dubbo         https://github.com/apache/dubbo                  7c4a0753540328ef5aac4a32407de410d23b7285
+debezium      https://github.com/debezium/debezium             ed2ce1a0b2d7ecfdf1330c0cd3aea7833e2715d1
+scikit-learn  https://github.com/scikit-learn/scikit-learn     28670983af594da3af78b01b3da2fbbe0c8b2927
+transformers  https://github.com/huggingface/transformers      90cbc670be7f8272dd4db2ebd5ba1cb3b918c4bc

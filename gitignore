@@ -1,0 +1,13 @@
+# Cloned repositories inside the run folders (large, and not ours to republish)
+runs/**/repo/
+
+# Python and editor files
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+.env
+
+# Archives
+*.zip
